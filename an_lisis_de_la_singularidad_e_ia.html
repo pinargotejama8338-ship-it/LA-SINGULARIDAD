@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Singularidad: Entre la Especulación y la Evidencia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e2e',
+                            950: '#0a0f1a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+    <!-- Barra de Navegación -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-2">
+                    <div class="w-3 h-3 rounded-full bg-indigo-500 animate-pulse"></div>
+                    <span class="font-bold text-lg tracking-tight text-white">IA & Singularidad</span>
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm font-medium text-slate-400">
+                    <a href="#musk" class="hover:text-white transition-colors">Afirmaciones de Musk</a>
+                    <a href="#evidencia" class="hover:text-white transition-colors">Evidencia Técnica</a>
+                    <a href="#pronosticos" class="hover:text-white transition-colors">Pronósticos</a>
+                    <a href="#riesgos" class="hover:text-white transition-colors">Riesgos Reales</a>
+                    <a href="#conclusion" class="hover:text-white transition-colors">Conclusión</a>
+                </div>
+                <!-- Botón móvil -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Menú desplegable móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-4 space-y-2">
+            <a href="#musk" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Afirmaciones de Musk</a>
+            <a href="#evidencia" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Evidencia Técnica</a>
+            <a href="#pronosticos" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Pronósticos</a>
+            <a href="#riesgos" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Riesgos Reales</a>
+            <a href="#conclusion" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Conclusión</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 lg:pt-44 lg:pb-28 overflow-hidden">
+        <!-- Efecto de luz de fondo -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 bg-indigo-600/20 blur-[120px] rounded-full pointer-events-none"></div>
+        
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs sm:text-sm font-medium mb-6">
+                <span>Análisis Crítico & Evidencia Científica</span>
+                <span class="text-indigo-500">•</span>
+                <span>Diciembre 2026</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                La “Singularidad” Tecnológica:<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-cyan-300 to-emerald-400">
+                    Hipótesis Especulativa vs. Realidad
+                </span>
+            </h1>
+            
+            <p class="max-w-3xl mx-auto text-lg sm:text-xl text-slate-400 leading-relaxed mb-10">
+                Sería el punto en que la IA pudiera mejorar sus propios diseños de forma autónoma y producir una inteligencia mucho mayor que la humana. Aunque hoy la IA ayuda a desarrollar IA, <strong class="text-slate-200 font-semibold">no es un hecho científico establecido</strong> ni existe aún un ciclo autónomo que genere sucesores radicalmente superiores.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#evidencia" class="px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold shadow-lg shadow-indigo-600/25 transition-all">
+                    Ver Evidencia Técnica
+                </a>
+                <a href="#riesgos" class="px-6 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold border border-slate-700 transition-all">
+                    Explorar Riesgos Reales
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección 1: Qué dice Musk -->
+    <section id="musk" class="py-16 sm:py-24 border-t border-slate-800/60 bg-slate-900/40">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Columna de Cita Destacada -->
+                <div class="lg:col-span-6">
+                    <div class="relative p-8 rounded-2xl bg-gradient-to-br from-slate-800/80 to-slate-900 border border-slate-700/80 shadow-2xl">
+                        <svg class="w-10 h-10 text-indigo-400/40 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                        </svg>
+                        <blockquote class="text-xl sm:text-2xl font-bold text-white leading-snug mb-4">
+                            “Unequivocal super intelligence has arrived. Welcome to the Singularity.”
+                        </blockquote>
+                        <p class="text-indigo-300 italic text-base mb-6">
+                            — “La superinteligencia inequívoca ha llegado. Bienvenidos a la Singularidad”.
+                        </p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-700/60 text-sm text-slate-400">
+                            <span class="font-semibold text-slate-200">Elon Musk (en X)</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 font-mono text-xs">22 Nov 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna de Análisis -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-cyan-500/10 text-cyan-400 text-xs font-bold uppercase tracking-wider">
+                        El Discurso Público
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white">Qué dice Elon Musk y cuál es el matiz</h2>
+                    <p class="text-slate-300 leading-relaxed">
+                        Su argumento se apoya en que los modelos de <strong>xAI</strong>, como <strong>Grok</strong>, participan cada vez más en la creación de la siguiente generación de modelos.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 rounded-xl bg-slate-800/50 border border-slate-700/50">
+                            <h3 class="font-semibold text-white text-sm mb-1">Marzo de 2026: Humanos "menos en el bucle"</h3>
+                            <p class="text-sm text-slate-400">
+                                Aunque afirmó que la intervención humana se reduce, aclaró que el proceso <strong>todavía no era totalmente automatizado</strong>, anticipando que podría estarlo hacia finales de 2026 o, a más tardar, en 2027.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/20">
+                            <h3 class="font-semibold text-amber-300 text-sm mb-1">Proyección vs. Demostración</h3>
+                            <p class="text-sm text-amber-200/80">
+                                Sostener que la inteligencia digital superará por órdenes de magnitud a la biológica son <strong>proyecciones sobre una tendencia</strong>, no una demostración de que ya exista una superinteligencia autónoma.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Qué muestran los resultados técnicos -->
+    <section id="evidencia" class="py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-block px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-3">
+                    Datos y Benchmarks
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Qué muestran los resultados técnicos</h2>
+                <p class="text-slate-400">
+                    La distinción entre <span class="text-white font-medium">«hacer parte del trabajo»</span> y <span class="text-white font-medium">«automatizar la investigación de IA de extremo a extremo»</span> es crucial.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Tarjeta 1: Darwin Gödel Machine (DGM) -->
+                <div class="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-indigo-500/20 text-indigo-300 text-xs font-semibold">Caso de Éxito Acotado (2025)</span>
+                            <span class="text-xs text-slate-500 font-mono">DGM System</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Darwin Gödel Machine (DGM)</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                            Sistema experimental que genera y modifica iterativamente el código de agentes de programación y prueba los cambios con benchmarks. Logró saltos notables en rendimiento:
+                        </p>
+
+                        <!-- Gráficos de Barras de Benchmarks -->
+                        <div class="space-y-6 mb-6 bg-slate-950/60 p-5 rounded-xl border border-slate-800/80">
+                            <!-- SWE-bench -->
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-2">
+                                    <span class="text-slate-300">SWE-bench (Resolución de código)</span>
+                                    <span class="text-emerald-400 font-bold">20.0% → 50.0%</span>
+                                </div>
+                                <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden relative">
+                                    <!-- Base -->
+                                    <div class="bg-slate-500 h-full rounded-full absolute top-0 left-0 z-10" style="width: 20%"></div>
+                                    <!-- Mejora -->
+                                    <div class="bg-gradient-to-r from-indigo-500 to-emerald-400 h-full rounded-full transition-all duration-1000" style="width: 50%"></div>
+                                </div>
+                                <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+                                    <span>Inicial: 20%</span>
+                                    <span>Optimizado: 50% (+30 pts)</span>
+                                </div>
+                            </div>
+
+                            <!-- Polyglot -->
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-2">
+                                    <span class="text-slate-300">Polyglot (Multilenguaje)</span>
+                                    <span class="text-cyan-400 font-bold">14.2% → 30.7%</span>
+                                </div>
+                                <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden relative">
+                                    <!-- Base -->
+                                    <div class="bg-slate-500 h-full rounded-full absolute top-0 left-0 z-10" style="width: 14.2%"></div>
+                                    <!-- Mejora -->
+                                    <div class="bg-gradient-to-r from-indigo-500 to-cyan-400 h-full rounded-full transition-all duration-1000" style="width: 30.7%"></div>
+                                </div>
+                                <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+                                    <span>Inicial: 14.2%</span>
+                                    <span>Optimizado: 30.7% (+16.5 pts)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-slate-800/60 border-l-4 border-indigo-500 text-xs sm:text-sm text-slate-300">
+                        <strong>El límite real:</strong> Optimizó agentes apoyados en <em>modelos fundacionales congelados</em>, usando entornos aislados (sandbox) y supervisión humana. No rediseña su inteligencia general ni inicia una cadena ilimitada.
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Evaluaciones de Agentes de Frontera -->
+                <div class="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 text-xs font-semibold">Investigación Abierta</span>
+                            <span class="text-xs text-slate-500 font-mono">6 Días • Miles de $ en cómputo</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Evaluaciones de Agentes de Frontera</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                            En dos evaluaciones exploratorias sobre problemas abiertos de investigación en IA, se dejó operar a agentes avanzados sin ayuda humana durante seis días consecutivos.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                            <div class="p-4 rounded-xl bg-emerald-950/30 border border-emerald-800/40">
+                                <div class="text-emerald-400 font-bold text-sm mb-2 flex items-center gap-1.5">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    Lo que sí lograron
+                                </div>
+                                <p class="text-xs text-slate-300 leading-relaxed">
+                                    Completaron tareas rutinarias de ingeniería de software y ejecución de código sin intervención humana directa.
+                                </p>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-rose-950/30 border border-rose-800/40">
+                                <div class="text-rose-400 font-bold text-sm mb-2 flex items-center gap-1.5">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                                    Dónde fallaron
+                                </div>
+                                <p class="text-xs text-slate-300 leading-relaxed">
+                                    No avanzaron sustancialmente en las preguntas científicas centrales ni produjeron descubrimientos clave.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2 mb-6">
+                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Cuellos de botella detectados por los autores:</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 text-xs border border-slate-700">Falta de criterio científico</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 text-xs border border-slate-700">Diseño experimental deficiente</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 text-xs border border-slate-700">Incapacidad de salir de callejones sin salida</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 text-xs border border-slate-700">Mala gestión de recursos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-slate-800/60 border-l-4 border-rose-500 text-xs sm:text-sm text-slate-300">
+                        <strong>Implicación:</strong> Aunque son solo dos casos y no definen el futuro lejano, contradicen la idea de que la investigación abierta ya esté automatizada de forma fiable.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 3: Qué dicen los pronósticos -->
+    <section id="pronosticos" class="py-16 sm:py-24 bg-slate-900/40 border-y border-slate-800/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <div class="inline-block px-3 py-1 rounded-lg bg-purple-500/10 text-purple-400 text-xs font-bold uppercase tracking-wider mb-3">
+                    Consenso de la Comunidad
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Qué dicen los pronósticos —y qué no dicen</h2>
+                <p class="text-slate-400">
+                    Basado en una encuesta publicada en 2024 a <strong class="text-white">2.778 investigadores de IA</strong> sobre cuándo las máquinas sin ayuda superarán a las personas en todas las tareas posibles.
+                </p>
+            </div>
+
+            <!-- Línea de tiempo visual -->
+            <div class="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 mb-8">
+                <h3 class="text-lg font-bold text-white mb-6">Horizonte Temporal Estimado (Encuesta a 2.778 Investigadores)</h3>
+                
+                <div class="relative pt-8 pb-4">
+                    <!-- Línea base -->
+                    <div class="h-2 w-full bg-slate-800 rounded-full relative">
+                        <div class="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 rounded-full" style="width: 75%"></div>
+                    </div>
+
+                    <!-- Marcadores -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+                        <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 relative">
+                            <span class="inline-block px-2.5 py-0.5 rounded bg-indigo-500/20 text-indigo-300 text-xs font-bold mb-2">Año 2027</span>
+                            <div class="text-2xl font-extrabold text-white mb-1">10% de Probabilidad</div>
+                            <p class="text-xs text-slate-400">Estimación temprana de la comunidad científica para el dominio total de tareas.</p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-slate-950 border border-purple-500/40 shadow-lg shadow-purple-900/10 relative">
+                            <span class="inline-block px-2.5 py-0.5 rounded bg-purple-500/20 text-purple-300 text-xs font-bold mb-2">Año 2047 (Mediana)</span>
+                            <div class="text-2xl font-extrabold text-white mb-1">50% de Probabilidad</div>
+                            <p class="text-xs text-slate-400">Punto medio en el que los investigadores consideran igual de probable que ocurra o no.</p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-slate-950 border border-rose-500/30 relative">
+                            <span class="inline-block px-2.5 py-0.5 rounded bg-rose-500/20 text-rose-300 text-xs font-bold mb-2">Riesgo Extremo</span>
+                            <div class="text-2xl font-extrabold text-white mb-1">38% – 51%</div>
+                            <p class="text-xs text-slate-400">De los encuestados asignó al menos un 10% de probabilidad a resultados tan graves como la extinción humana.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-start gap-3 text-xs sm:text-sm text-slate-400">
+                    <svg class="w-5 h-5 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <p>
+                        <strong>Lo que NO dicen los pronósticos:</strong> La encuesta no define ni mide específicamente una "singularidad" o una explosión recursiva. El resultado refleja una <em>distribución de expectativas subjetivas</em> con incertidumbre sustancial, no una predicción científica segura.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 4: Los riesgos reales -->
+    <section id="riesgos" class="py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-block px-3 py-1 rounded-lg bg-amber-500/10 text-amber-400 text-xs font-bold uppercase tracking-wider mb-3">
+                    Impacto Inmediato y a Mediano Plazo
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Los riesgos reales (sin necesidad de Singularidad)</h2>
+                <p class="text-slate-400">
+                    Aunque la Singularidad no haya llegado, el debate es urgente. Si la IA gana autonomía en investigación, ciberseguridad, software y economía, los errores y abusos podrían escalar más rápido de lo que las instituciones pueden reaccionar.
+                </p>
+            </div>
+
+            <!-- Grid de 5 Riesgos Concretos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Riesgo 1 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-500/40 transition-colors group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">1. Pérdida gradual de supervisión</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Reducción progresiva del control humano a medida que los modelos automatizan más etapas críticas del desarrollo y despliegue tecnológico.
+                    </p>
+                </div>
+
+                <!-- Riesgo 2 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-500/40 transition-colors group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">2. Metas mal especificadas</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Sistemas altamente competentes desde el punto de vista técnico que optimizan objetivos mal definidos, generando consecuencias no deseadas.
+                    </p>
+                </div>
+
+                <!-- Riesgo 3 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-500/40 transition-colors group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">3. Concentración de poder</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Acumulación de capacidad tecnológica, económica y política en muy pocas corporaciones o Estados con recursos para entrenar IA avanzada.
+                    </p>
+                </div>
+
+                <!-- Riesgo 4 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-rose-500/40 transition-colors group">
+                    <div class="w-12 h-12 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">4. Usos maliciosos autónomos</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Automatización a gran escala de ciberataques, campañas de desinformación, vigilancia masiva y desarrollo o despliegue de armas.
+                    </p>
+                </div>
+
+                <!-- Riesgo 5 -->
+                <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/40 transition-colors group md:col-span-2 lg:col-span-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-white mb-2">5. Problema de verificación y alineamiento</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Dificultad creciente para auditar y verificar de forma confiable que un sistema cada vez más autónomo y complejo siga genuinamente alineado con las intenciones y valores humanos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 5: Conclusión y Criterios de Evaluación -->
+    <section id="conclusion" class="py-16 sm:py-24 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="p-8 sm:p-12 rounded-3xl bg-slate-900 border border-indigo-500/30 shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-indigo-500/10 blur-3xl rounded-full pointer-events-none"></div>
+                
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4">Conclusión: ¿Cómo evaluar afirmaciones futuras?</h2>
+                <p class="text-slate-300 leading-relaxed mb-8">
+                    La evidencia respalda que existen prototipos capaces de mejorar componentes limitados mediante ciclos automatizados, pero <strong>no demuestra una superinteligencia general ni una mejora recursiva autónoma</strong> sin asistencia humana.
+                </p>
+
+                <div class="bg-slate-950/80 rounded-2xl p-6 border border-slate-800">
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-indigo-400 mb-4">
+                        Estándar de prueba exigido por el rigor científico:
+                    </h3>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
+                            <span><strong>Demostraciones reproducibles</strong> de mejora persistente y generalizable (no solo en benchmarks aislados).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
+                            <span><strong>Mejora del proceso generador:</strong> Evidencia de que el sistema mejora tanto su desempeño como el método que produce a sus sucesores.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
+                            <span><strong>Transparencia total:</strong> Documentación clara del grado de intervención humana, costes computacionales y controles aplicados.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-900 text-center text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Síntesis informativa sobre el debate de la Singularidad Tecnológica y la Inteligencia Artificial (2026).</p>
+        </div>
+    </footer>
+
+    <!-- Script para interactividad del menú móvil -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+
+            if (btn && menu) {
+                btn.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                });
+
+                // Cerrar menú al hacer clic en un enlace
+                const links = menu.querySelectorAll('a');
+                links.forEach(link => {
+                    link.addEventListener('click', () => {
+                        menu.classList.add('hidden');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
